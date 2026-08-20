@@ -15,3 +15,9 @@ __pycache__/
 .DS_Store
 
 node_modules
+
+# SECURITY FIX: Ensure environment files containing sensitive credentials are never tracked.
+# The template file (.env.example) is explicitly allowed.
+.env
+.env.*
+!.env.example
